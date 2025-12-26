@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartLink Agency - Accueil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #002147;
+            --secondary-color: #FF8C00;
+            --text-color: #333;
+            --white: #fff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--white);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 20px 0;
+        }
+        header .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        span{
+            font-weight: bold;
+        }
+        span span{
+            color: #FF8C00;
+        }
+        nav ul {
+            display: flex;
+        }
+        nav ul li {
+            margin-left: 30px;
+        }
+        nav ul li:first-child {
+            margin-left: 0;
+        }
+        nav ul li a {
+            color: var(--white);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: var(--secondary-color);
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .btn:hover {
+            background-color: #e67300;
+            transform: translateY(-2px);
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 0;
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .hero-text {
+            flex: 1;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        .hero-text .hero-buttons .btn {
+            margin-right: 15px;
+        }
+        .hero-text .hero-buttons .btn:last-child {
+            margin-right: 0;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: right;
+        }
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        #services {
+            padding: 60px 0;
+            background-color: #f9f9f9;
+        }
+        #services .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+        #services h2 {
+            font-size: 1.8rem;
+            margin-bottom: 40px;
+            color: var(--primary-color);
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .service-item {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+        .service-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .service-item i {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        .service-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--text-color);
+        }
+        #about {
+            padding: 60px 0;
+        }
+        #about .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+        }
+        .about-text {
+            flex: 1;
+        }
+        .about-text h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        .about-text p {
+            margin-bottom: 20px;
+        }
+        .about-text ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .about-text ul li {
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        .about-text ul li i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+        .about-image {
+            flex: 1;
+            text-align: right;
+        }
+        .about-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        footer {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 40px 0 20px;
+        }
+        footer .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 20px;
+        }
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        .footer-section p, .footer-section a {
+            color: #ddd;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+        .footer-section .social-icons {
+            margin-top: 10px;
+        }
+        footer nav ul {
+            display: flex;
+            flex-direction: column;
+        }
+        footer nav ul li {
+            margin-bottom: 8px;
+        }
+        footer nav ul li a {
+            color: #ddd;
+        }
+        footer form input, 
+        footer form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 5px;
+        }
+        footer form input:focus, 
+        footer form textarea:focus {
+            outline: 2px solid var(--secondary-color);
+        }
+        footer form button {
+            width: 100%;
+            background: var(--secondary-color);
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        footer form button:hover {
+            background-color: #e67300;
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #ddd;
+        }
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        /* Responsive */
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+            }
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+            }
+            nav ul li {
+                margin: 10px 0;
+            }
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-image {
+                margin-top: 20px;
+                text-align: center;
+            }
+            #about .container {
+                flex-direction: column;
+            }
+            .about-image {
+                margin-top: 20px;
+                text-align: center;
+            }
+            footer .container {
+                flex-direction: column;
+            }
+            .footer-section {
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="fade-in">
+    <div class="container">
+        <div class="logo"><span>Smart<span>Link</span> Agency</span></div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Nos Services</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#contact" class="btn">Demandez un devis</a>
+    </div>
+</header>
+
+<section id="accueil" class="hero fade-in">
+    <div class="hero-text">
+        <h1>Des solutions simples et efficaces pour vos besoins professionnels</h1>
+        <div class="hero-buttons">
+            <a href="#services" class="btn">Nos Services</a>
+            <a href="#contact" class="btn">Demandez un devis</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="illustration.jpg" alt="Illustration de services professionnels">
+    </div>
+</section>
+
+<section id="services" class="fade-in">
+    <div class="container">
+        <h2>Nos Services</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Création de visuels</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Sites Web</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-file-alt"></i>
+                <h3>Rédaction de textes pros</h3>
+            </div>
+            <div class="service-item">
+                <i class="fab fa-facebook"></i>
+                <h3>Gestion pages Facebook</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-id-card"></i>
+                <h3>CV professionnels</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-file-powerpoint"></i>
+                <h3>Présentation PowerPoint</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-file-contract"></i>
+                <h3>Contrats officiels</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Idées business</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Branding & Marketing</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="fade-in">
+    <div class="container">
+        <div class="about-text">
+            <h2>À Propos de Nous</h2>
+            <p><span>Smart<span>Link</span> Agency</span> est une équipe dédiée à vous offrir des solutions adaptées à vos besoins professionnels. Grâce à notre expertise en communication et marketing, nous vous aidons à vous démarquer et à atteindre vos objectifs.</p>
+            <ul>
+                <li><i class="fas fa-check"></i>Rapides</li>
+                <li><i class="fas fa-check"></i>Fiables</li>
+                <li><i class="fas fa-check"></i>Professionnalisme</li>
+            </ul>
+        </div>
+        <div class="about-image">
+            <img src="travail.jpg" alt="Notre équipe en action">
+        </div>
+    </div>
+</section>
+
+<footer id="contact" class="fade-in">
+    <div class="container">
+        <div class="footer-section">
+            <h3>Contactez-nous</h3>
+            <p><i class="fab fa-whatsapp"></i><a href="https://wa.me/+237656848045">+237 6 56 84 80 45</a></p>
+            <p><i class="fab fa-whatsapp"></i><a href="https://wa.me/+237656848045">+237 6 71 16 95 83</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:devbosco00@gmail.com">devbosco00@gmail.com</a></p>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Nos Services</a></li>
+                    <li><a href="#about">À Propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-section">
+            <h3>Formulaire de Contact</h3>
+            <form id="contactForm" action="script.php" method="POST">
+                <input type="text" name="name" placeholder="sujet" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <textarea name="message" rows="4" placeholder="Votre message" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 SmartLink Agency. Tous droits r&eacute;serv&eacute;s.</p>
+</footer>
+</body>
+</html>
